@@ -1,0 +1,20 @@
+2026-03-04 09:24:09,763 INFO:RandomForest RMSE: 162.32
+2026-03-04 09:25:42,572 INFO:RandomForest RMSE: 162.32
+2026-03-04 09:27:13,853 INFO:RandomForest RMSE: 162.32
+2026-03-04 09:27:48,043 INFO:RandomForest RMSE: 162.32
+2026-03-04 09:38:24,400 INFO:RandomForest - RMSE: 162.32, R2: 0.00
+2026-03-04 09:38:24,400 INFO:Model saved to model.joblib
+2026-03-04 09:42:37,966 INFO:RandomForest - RMSE: 162.32, R2: 0.00
+2026-03-04 09:42:37,972 INFO:Model saved to model.joblib
+2026-03-04 10:04:48,573 INFO:RandomForest - RMSE: 162.32, R2: 0.00
+2026-03-04 10:04:48,578 INFO:Model saved to model.joblib
+2026-03-04 10:08:35,231 INFO:RandomForest - RMSE: 162.32, R2: 0.00
+2026-03-04 10:08:35,234 INFO:Model saved to model.joblib
+2026-03-04 10:10:13,268 INFO:RandomForest - RMSE: 162.32, R2: 0.00
+2026-03-04 10:10:13,273 INFO:Model saved to model.joblib
+2026-03-04 10:16:13,216 INFO:RandomForest - RMSE: 162.32, R2: 0.00
+2026-03-04 10:16:13,221 INFO:Model saved to model.joblib
+2026-03-04 10:33:03,503 INFO:RandomForest - RMSE: 162.32, R2: 0.00
+2026-03-04 10:33:03,506 INFO:Model saved to model.joblib
+2026-03-04 11:04:44,492 INFO:RandomForest - RMSE: 162.32, R2: 0.00
+2026-03-04 11:04:44,499 INFO:Model saved to model.joblib
